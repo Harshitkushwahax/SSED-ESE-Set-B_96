@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | Harshit Kumar Kushwaha | 202401100400096 | CSE AIML-B | Harshitkushwahax | harshitx1 |
 
-[Question paper](https://github.com/atindeRR/SSED-ESE-Set-B/blob/6a84d00/README.md) · [Submission fork](https://github.com/Harshitkushwahax/SSED-ESE-Set-B_96) · [Submission comparison](https://github.com/atindeRR/SSED-ESE-Set-B/compare/master...Harshitkushwahax:SSED-ESE-Set-B_96:master?expand=1)
+[Question paper](https://github.com/atindeRR/SSED-ESE-Set-B/blob/6a84d00/README.md) · [Submission fork](https://github.com/Harshitkushwahax/SSED-ESE-Set-B_96) · [Submission Pull Request #9](https://github.com/atindeRR/SSED-ESE-Set-B/pull/9)
 
 ```text
 Browser → NodePort → NGINX + Angular → /api/* → Spring Boot

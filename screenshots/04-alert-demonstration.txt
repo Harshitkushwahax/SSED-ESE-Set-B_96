@@ -22,3 +22,4 @@ Menu response delay: 1500 ms. Requests sent via the frontend Service.
 2026-12-18T13:58:44.6654557+05:30 requests=145 state=pending health=ok
 2026-12-18T13:58:56.8986489+05:30 requests=153 state=firing health=ok
 Observed firing: True
+2026-12-18T14:03:53.2991776+05:30 recovery: Grafana state=inactive health=ok; Prometheus target=up; controlled delay configured=False
